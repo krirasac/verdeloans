@@ -1,0 +1,180 @@
+
+/*General Across All Pages*/
+
+/*FONTS*/
+@import url('https://fonts.googleapis.com/css2?family=Cabin:ital,wght@0,400..700;1,400..700&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+
+*
+{
+  font-family: 'Lato', sans-serif;
+}
+
+h1, h2, h3, h4, h5, h6
+{
+  font-family: 'Playfair Display', sans-serif;
+  text-transform: uppercase;
+}
+
+hr
+{
+    border: 1px solid #d6b64b;
+    width: 100%;
+    border-radius: 10px;
+}
+
+/*BACKGROUND*/
+body{
+    display: flex;
+    background-color: #F8F5EE;
+    margin: 100px;
+}
+
+/*NAVIGATION BAR*/
+nav {
+    width: 15%;
+    height: 100vh;
+
+    position: fixed;
+    top: 0;
+    left: 0;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center; 
+    align-items: flex-center; 
+
+    background-color: #83822a;
+    color: #F8F5EE;
+    padding-left: 30px; /* optional: add some left padding */
+}
+
+nav div
+{
+    gap: 20px;
+}
+
+nav a {
+    top: 50%;
+    display: flex;
+
+
+    border-radius: 20px 0px 0px 20px;
+    text-decoration: none;
+    font-size: clamp(1rem, 5vw, 1.4rem);
+    gap: 10px;
+    color: #F8F5EE;
+    width: 100%; /* make hover effect span full width */
+}
+
+nav a:visited {
+    color:#F8F5EE;
+    text-decoration: none;
+}
+
+.pages a
+{
+    font-weight: 700;
+    gap: 20px;
+    padding: 20px;
+}
+
+.pages a:hover, .pages a.active{
+    background-color: #F8F5EE;
+    color: #97A550;
+}
+
+/*icons on the navbar*/
+.icon { 
+    width: 25px;
+    height: 25px;
+    flex-shrink: 0; /* prevent icon from resizing weirdly */
+}
+
+.link-text {
+  padding-left: 10px;   /* adds space only around the text */
+  padding-right: 5px;
+}
+
+/*PROFILE SECTION*/
+.profile 
+{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    margin-top: 35%;
+    margin-bottom: 50px; /* space before the menu */
+}
+
+.pfp /*profile picture*/
+{
+    width: 100px;
+    height: 100px;
+}
+
+.profile:hover /*hide the effects*/
+{
+    background-color: transparent;
+    color: #F8F5EE;
+}
+
+/*BUTTONS*/
+.confirm{
+    background-color: #97A550;
+    color: #F8F5EE;
+    font-size: 1.3rem;
+
+    font-weight: 800;
+    padding: 10px 20px;
+    border-radius: 5px;
+    border: none;
+    text-transform: uppercase;
+    width: fit-content;
+}
+
+.confirm:not(.app-status):hover {
+    background-color: #d6b64b;
+    color: #575a17;
+    cursor: pointer;
+}
+
+.deny {
+    background-color: #b66b2d;
+    color: #F8F5EE;
+
+    font-weight: 800;
+    padding: 10px 20px;
+    border-radius: 5px;
+    border: none;
+    text-transform: uppercase;
+    width: fit-content;
+}
+
+.event{
+    background-color: #d6b64b;
+    color: #F8F5EE;
+
+    font-weight: 800;
+    padding: 10px 20px;
+    border-radius: 5px;
+    border: none;
+    text-transform: uppercase;
+    width: fit-content;
+}
+
+/*LOGOUT BUTTON*/
+.logout{
+    background-color: #acb96c;
+    padding: 20px;
+    margin-top: auto;
+    left:0;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.logoutBTN {
+    display: flex;          
+    align-items: center;    
+    gap: 10px;       
+    width: 100%;          
+}

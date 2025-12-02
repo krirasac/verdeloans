@@ -1,0 +1,117 @@
+/*dashboard main layout*/
+.main {
+    position: absolute;
+    left: 25%;
+    top: 5%;
+    right: 12%;
+
+    display: grid;
+    grid-template-columns: 55% 50%; /* two equal columns */
+    grid-auto-rows: auto;
+    gap: 60px;
+    margin-right: 5px;
+}
+
+/* HEADER fills up both columns */
+.header {
+    grid-column: span 2;
+    display: flex;
+    justify-content: end;
+}
+
+/* make ACTIVE LOANS fill up both columns */
+.section:last-child {
+    grid-column: span 2;
+    margin-bottom: 5%;
+}
+
+/*DASHBOARD DETAILS*/
+/*divides each section */
+.section {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    gap: 10px;
+}
+
+/*box design of each section*/
+.contain {
+    border-radius: 8px;
+    padding: 20px;
+    border: 2px solid #d4c47c;
+
+    /* styling */
+    background: #fffefb;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    height:fit-content;
+}
+
+/*layout format within each section*/
+.details {
+    display: grid;
+    grid-template-columns: 70px 2fr 1fr; /* logo | other infos */
+    align-items: center;
+    column-gap: 35px;
+    row-gap: 10px;
+    padding: 10px;
+}
+
+/*divider for each item*/
+hr {
+    grid-column: span 3;
+}
+
+.details .logo img {
+  width: 65px;
+  height: 65px;
+}
+
+.details .info p {
+  margin: 5px 0px;
+}
+
+.details .balance {
+    grid-column: span 3;
+}
+
+.balance{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    justify-items: center;
+    gap: 10%;
+}
+
+.balance > :first-child { justify-self: start; text-align: left; }
+.balance > :last-child { justify-self: end; text-align: right; }
+
+.app-status, .action {
+    width: fit-content;
+    text-align: justify;
+    justify-self: end;
+}
+
+/*layout and design for ACTIVE LOANS SECTION*/
+.details:last-child {
+    grid-column: span 2;
+}
+
+/*table design*/
+table {
+    border-collapse: collapse;
+    width: 100%;
+}
+
+thead tr {
+    font-weight: 700;
+}
+
+td, tr {
+    padding: 12px 16px;
+    text-align: center; 
+    vertical-align: middle;
+}
+
+tr:not(thead tr):hover {
+    background-color: #e4e8ea;
+}
+
